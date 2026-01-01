@@ -1,0 +1,76 @@
+Basic Programming Exercises
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Write a program to accept two integers and an operator, print the operated output
+
+Input 
+12
+34
++
+
+Constraints 
+
+-1000 <= n1, n2 <= 1000
+
+Operator
++ - * / %
+____________________________________________
+
+Write a program to accept an integer and the print the digit in the 
+UNIT position
+
+1890
+
+0
+
+-1677
+
+7
+
+-10^9 <= n <= 10^9
+
+_______________________________________________
+
+Write a program to accept a character and print UPPERCASE or LOWERCASE or DIGIT
+or INVALID INPUT
+
+W
+
+UPPERCASE
+
+0
+
+DIGIT
+
+$
+
+INVALID INPUT
+
+_________________________________________________
+
+Write a program to accept two characters and check if they are equal, output is EQUAL or NOT EQUAL
+
+ch1 and ch2 - any character
+
+_________________________________________________
+
+Write a program to accept the RADIUS of a Circle , print the circumference and Area of the circle
+
+__________________________________________________
+
+Write a program to accept lengths of 3 Line segment , check if we can construct a Triangle using the three lengths
+
+1 <= len1,  len2,  len3 <= 100
+
+___________________________________________________
+
+
+Write a program to accept lengths of 3 Line segment , check the type of triangle it forms
+
+Triangles are classified by sides into Scalene (no equal sides), Isosceles (two equal sides), and Equilateral (all sides equal).
+By angles, they are Acute (all angles < 90°), Right (one 90° angle), and Obtuse (one angle > 90°). The common "three types" usually refers to the side classification: Scalene, Isosceles, and Equilateral.
+
+1 <= len1,  len2,  len3 <= 100
+
+___________________________________________________
+

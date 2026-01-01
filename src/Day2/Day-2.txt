@@ -1,0 +1,49 @@
+Write a program to accept 6 integers representing two times, hh1 mm1 ss1 and hh2 mm2 ss2, find the difference between them, print the time as a positive value.
+
+Input
+8 34 45
+11 55 5
+Output
+
+3 20 20
+Note : 
+Convert both time into seconds
+Find the difference in terms of number of seconds
+Convert it to hh mm ss
+_________________________________________
+
+There are three planes A, B and C. Plane A will takeoff on every pth day i.e. p, 2p, 3p and so on. Plane B will takeoff on every qth day and plane C will takeoff on every rth day. There is only one runway and the takeoff timing is same for each of the three planes on each day. Your task is to find out the maximum number of flights that will successfully takeoff in the period of N days.
+Note: If there is collision between the flights no flight will take off on that day.
+input format : The first line of the input contains a single integer T, the number of test cases.
+Then T lines follow each containing four space-separated integers N, p, q and r as denoted in the statement.
+output format    For each test case print a single integer representing the maximum number of flights that will successfully takeoff in the period of N days.
+sample input :
+
+In: 10 2 3 4
+Out : 4
+In : 10 2 2 4
+Out : 0
+Test Cases
+
+81858 56 44 93
+81718 47 7 76
+95009 11 29 98
+35706 39 81 27
+43441 80 50 41
+25335 33 46 79
+83921 6 23 69
+12168 66 65 77
+74291 3 63 73
+6055 13 93 31
+
+Output for the testcases
+3870
+13650
+12055
+1628
+2192
+1575
+15810
+469
+23939
+570
